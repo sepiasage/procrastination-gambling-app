@@ -15,6 +15,7 @@ class _HomepageState extends State<Homepage> {
   final TextEditingController _taskController = TextEditingController();
   final List<String> _tasks = [];
 
+  
   // 3. Function for the "Add Task" button
   void _addTask() {
     final text = _taskController.text.trim();
@@ -160,91 +161,6 @@ class _HomepageState extends State<Homepage> {
           ),
         ),
 
-        bottomNavigationBar: BottomAppBar(
-          child: Container(
-            height: 50,
-            color: Colors.grey,
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                IconButton(
-                  icon: Icon(
-                    Icons.assignment_turned_in,
-                    color: _currentIndex == 0 ? Colors.white : Colors.black,
-                  ),
-                  onPressed: () {
-                    // Navigate to home page
-                    setState(() {
-                      _currentIndex = 0;
-                    });
-                  },
-                ),
-                IconButton(
-                  icon: Icon(
-                    Icons.calendar_month,
-                    color: _currentIndex == 1 ? Colors.white : Colors.black,
-                  ),
-                  onPressed: () {
-                    // Navigate to calendar page
-                    setState(() {
-                      _currentIndex = 1;
-                    });
-                  },
-                ),
-                IconButton(
-                  icon: Icon(
-                    Icons.support_agent,
-                    color: _currentIndex == 2 ? Colors.white : Colors.black,
-                  ),
-                  onPressed: () {
-                    // Navigate to chatbot page
-                    setState(() {
-                      _currentIndex = 2;
-                    });
-                  },
-                ),
-                IconButton(
-                  icon: Icon(
-                    Icons.person,
-                    color: _currentIndex == 3 ? Colors.white : Colors.black,
-                  ),
-                  onPressed: () {
-                    // Navigate to settings page
-                    setState(() {
-                      _currentIndex = 3;
-                    });
-                    // Navigate to the ProfilePage
-                    Navigator.push(
-                      context,
-                      PageRouteBuilder(
-                        pageBuilder: (context, animation, secondaryAnimation) =>
-                            const Profilepage(),
-                        transitionsBuilder:
-                            (context, animation, secondaryAnimation, child) {
-                              const begin = Offset(1.0, 0.0);
-                              const end = Offset.zero;
-                              const curve = Curves.easeInOut;
-
-                              final tween = Tween(
-                                begin: begin,
-                                end: end,
-                              ).chain(CurveTween(curve: curve));
-                              final offsetAnimation = animation.drive(tween);
-
-                              return SlideTransition(
-                                position: offsetAnimation,
-                                child: child,
-                              );
-                            },
-                        transitionDuration: const Duration(milliseconds: 300),
-                      ),
-                    );
-                  },
-                ),
-              ],
-            ),
-          ),
-        ),
       ),
     );
   }
