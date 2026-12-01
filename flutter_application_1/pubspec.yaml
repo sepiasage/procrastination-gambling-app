@@ -1,6 +1,6 @@
 name: flutter_application_1
 description: "A new Flutter project."
-publish_to: 'none'
+publish_to: "none"
 version: 0.1.0+1
 
 environment:
@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  table_calendar: ^3.3.0
 
 dev_dependencies:
   flutter_test:
@@ -16,7 +17,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
 
 flutter:
-  uses-material-design: true
+    uses-material-design: true
 fonts:
   - family: Roboto
     fonts:
