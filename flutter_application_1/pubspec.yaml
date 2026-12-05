@@ -4,11 +4,12 @@ publish_to: "none"
 version: 0.1.0+1
 
 environment:
-  sdk: ^3.12.2
+  sdk: ^3.10.0
 
 dependencies:
   flutter:
     sdk: flutter
+  image_picker: ^1.1.2
   table_calendar: ^3.3.0
 
 dev_dependencies:
