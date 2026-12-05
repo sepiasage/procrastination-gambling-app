@@ -38,7 +38,7 @@ class _MainScreenState extends State<MainScreen> {
   final List<Widget> _pages = const [
     Homepage(),      // Index 0
     CalendarPage(),  // Index 1
-    ChatbotPage(),   // Index 2
+    Chatbot(),   // Index 2
     Profilepage(),   // Index 3
   ];
 
